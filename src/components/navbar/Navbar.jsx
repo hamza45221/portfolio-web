@@ -1,7 +1,7 @@
 import React from "react";
 import "./Navbar.css";
 import { Link } from "react-scroll";
-import logo from "../../assets/images.png";
+import logo from "../../assets/ham_logo.png";
 const Navbar = () => {
   return (
     <div className="container">
@@ -32,7 +32,7 @@ const Navbar = () => {
                 <Link to="portfolio">Portfolio</Link>
               </li>
               <li className="nav-item link4">
-                <Link to="clients">Clients</Link>
+                <Link to="clients">Experience</Link>
               </li>
             </ul>
             <Link to="contact"><button className="btn btn-light ">Contact Me</button></Link>

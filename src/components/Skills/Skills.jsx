@@ -19,43 +19,53 @@ const Skills = () => {
   return (
     <div className="container" id="about">
       <div className="row">
-        <div className="col-10 col-sm-10 col-md-10 col-lg-10 col-xl-10 " data-aos="fade-up">
-          <h1 className="heading">What I do</h1>
+        <div className="col-12 " data-aos="fade-up">
+          <h1 className="heading">About Me & Skills</h1>
           <p className="summary text-center">
-            I am a skilled and passionate web designer with experience in
-            creating visually appealing and user-friendly websites.i have a
-            strong understanding of design and a keen eye for detail.i am
-            profficient in HTML, CSS, Bootstrap, javascript and ReactJS as well as design software
-            such as Figma.
+            PHP/Laravel Backend Developer with 1 year of experience building dynamic web applications across multiple domains. Skilled in backend development, database management, and API integration, with a passion for writing clean, maintainable code.
           </p>
-          <div className="skills">
-            <div className="d-flex skills-sections">
-              <img src={skill1} className="skill-img"></img>
-              <div className="skills-para">
-                <b>UI/UX design</b>
-                <div>
-                  Lorem ipsum dolor sit, amet consectetur adipisicing elit.
-                  Eligendi, facere!
+          <div className="skills-container">
+            <div className="skill-card" data-aos="fade-up">
+              <div className="skill-icon">
+                <i className="backend-icon">⚙️</i>
+              </div>
+              <div className="skill-content">
+                <h3>Backend Development</h3>
+                <p>PHP, Laravel, MySQL database management, API integration, scalable web applications</p>
+                <div className="skill-tags">
+                  <span className="tag">PHP</span>
+                  <span className="tag">Laravel</span>
+                  <span className="tag">MySQL</span>
+                  <span className="tag">API</span>
                 </div>
               </div>
             </div>
-            <div className="d-flex skills-sections">
-              <img src={skill2} className="skill-img"></img>
-              <div className="skills-para">
-                <b>Frontend Web Development</b>
-                <div>
-                  Lorem ipsum dolor sit, amet consectetur adipisicing elit.
-                  Eligendi, facere!
+            <div className="skill-card" data-aos="fade-up" data-aos-delay="100">
+              <div className="skill-icon">
+                <i className="frontend-icon">🎨</i>
+              </div>
+              <div className="skill-content">
+                <h3>Frontend Technologies</h3>
+                <p>HTML5, CSS3, Bootstrap5, JavaScript (ES+), jQuery, React.js</p>
+                <div className="skill-tags">
+                  <span className="tag">HTML5</span>
+                  <span className="tag">CSS3</span>
+                  <span className="tag">Bootstrap</span>
+                  <span className="tag">React</span>
                 </div>
               </div>
             </div>
-            <div className=" skills-sections">
-              <img src={skill3} className="skill-img"></img>
-              <div className="skills-para">
-                <b>MS Office</b>
-                <div>
-                  Lorem ipsum dolor sit, amet consectetur adipisicing elit.
-                  Eligendi, facere!
+            <div className="skill-card" data-aos="fade-up" data-aos-delay="200">
+              <div className="skill-icon">
+                <i className="tools-icon">🛠️</i>
+              </div>
+              <div className="skill-content">
+                <h3>Tools & Version Control</h3>
+                <p>GitHub, responsive design, modern web frameworks</p>
+                <div className="skill-tags">
+                  <span className="tag">GitHub</span>
+                  <span className="tag">Responsive</span>
+                  <span className="tag">Frameworks</span>
                 </div>
               </div>
             </div>

@@ -1,8 +1,8 @@
 import React, { useEffect } from "react";
 import "./Intro.css";
 
-import women from "../../assets/women.png";
-import Resume from "../../assets/LaibaRamzanResume.pdf";
+import profile from "../../assets/man.png";
+import Resume from "../../assets/HamzaFCV.pdf";
 import AOS from "aos";
 import "aos/dist/aos.css"; // Import AOS CSS
 
@@ -16,9 +16,8 @@ const Intro = () => {
     });
   }, []);
 
- const  handledownload=()=>{
-  const resumeUrl =process.env.PUBLIC_URL+Resume;
-window.open(resumeUrl,"_blank");
+ const handledownload=()=>{
+  window.open(Resume, "_blank");
  }
   return (
     <div className="container "id="home">
@@ -27,18 +26,17 @@ window.open(resumeUrl,"_blank");
           <div>Hello!</div>
 
           <h1>
-            I'm Laiba,
-            <div>Frontend Web Developer.</div>
+            I'm Muhammad Hamza Javed,
+            <div>PHP/Laravel Backend Developer.</div>
           </h1>
 
           <p>
-            I am a skilled and passionate web designer with experience in
-            creating visually appealing and user-friendly websites.
+            1 year of experience as a PHP Laravel developer, building dynamic web applications across multiple domains. Skilled in backend development, database management, and API integration, with a passion for writing clean, maintainable code and staying updated with industry trends.
           </p>
           <button className="btn btn-light" onClick={handledownload}>Download Resume</button>
         </div>
-        <div className="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-6  " data-aos="fade-left">
-          <img src={women} className="women"></img>
+        <div className="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-6  d-flex justify-content-center align-items-center" data-aos="fade-left">
+          <img src={profile} className="women"></img>
         </div>
       </div>
     </div>
